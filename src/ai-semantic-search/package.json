@@ -1,0 +1,63 @@
+{
+  "name": "ai-semantic-search",
+  "version": "1.0.0",
+  "description": "Semantic search implementation for AI applications. Embeddings-based search with ranking, filtering, hybrid search.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-semantic-search": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "semantic-search",
+    "embeddings",
+    "vector-search",
+    "similarity",
+    "ranking",
+    "hybrid-search",
+    "bm25",
+    "openai",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "nlp",
+    "search-engine"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-semantic-search"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-semantic-search#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-semantic-search/issues"
+  },
+  "dependencies": {
+    "openai": "^4.73.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "ai-memory",
+  "version": "1.0.0",
+  "description": "Conversation memory and context management for AI agents. Short-term, long-term, summary memory. Redis, SQLite, in-memory stores.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-memory": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "memory",
+    "conversation",
+    "context",
+    "chat-history",
+    "short-term-memory",
+    "long-term-memory",
+    "summary",
+    "redis",
+    "sqlite",
+    "vector-store",
+    "embeddings",
+    "rag",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "chatbot"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-memory"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-memory#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-memory/issues"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

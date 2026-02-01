@@ -1,0 +1,67 @@
+{
+  "name": "ai-function-call",
+  "version": "1.0.0",
+  "description": "Function calling and tool use for LLMs. OpenAI functions, Anthropic tools. Schema validation, type-safe handlers.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-function-call": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "function-calling",
+    "tool-use",
+    "openai",
+    "anthropic",
+    "claude",
+    "gpt",
+    "tools",
+    "functions",
+    "schema",
+    "json-schema",
+    "validation",
+    "type-safe",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "mcp"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-function-call"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-function-call#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-function-call/issues"
+  },
+  "dependencies": {
+    "openai": "^4.73.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

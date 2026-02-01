@@ -1,0 +1,65 @@
+{
+  "name": "ai-multimodal",
+  "version": "1.0.0",
+  "description": "Vision and audio AI integration. GPT-4 Vision, Claude Vision, Whisper. Image analysis, transcription, multimodal prompts.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-multimodal": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "multimodal",
+    "vision",
+    "audio",
+    "image",
+    "whisper",
+    "transcription",
+    "gpt-4-vision",
+    "claude-vision",
+    "openai",
+    "anthropic",
+    "image-analysis",
+    "speech-to-text",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-multimodal"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-multimodal#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-multimodal/issues"
+  },
+  "dependencies": {
+    "openai": "^4.73.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

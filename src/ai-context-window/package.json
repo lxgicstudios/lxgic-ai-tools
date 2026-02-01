@@ -1,0 +1,64 @@
+{
+  "name": "ai-context-window",
+  "version": "1.0.0",
+  "description": "Context window management for LLMs. Chunking, prioritization, sliding windows. Optimize context usage for GPT-4, Claude.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-context-window": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "context-window",
+    "context",
+    "tokens",
+    "chunking",
+    "sliding-window",
+    "openai",
+    "anthropic",
+    "claude",
+    "gpt",
+    "optimization",
+    "text-splitting",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "rag"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-context-window"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-context-window#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-context-window/issues"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

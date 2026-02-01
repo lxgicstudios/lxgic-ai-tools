@@ -1,0 +1,66 @@
+{
+  "name": "ai-embedding",
+  "version": "1.0.0",
+  "description": "Generate and manage embeddings for AI applications. OpenAI, Cohere, Voyage, local models. Caching, similarity, batch processing.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-embedding": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "embeddings",
+    "vector",
+    "openai",
+    "cohere",
+    "voyage",
+    "semantic-search",
+    "similarity",
+    "cosine",
+    "rag",
+    "retrieval",
+    "text-embedding",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "nlp",
+    "machine-learning"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-embedding"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-embedding#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-embedding/issues"
+  },
+  "dependencies": {
+    "openai": "^4.73.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

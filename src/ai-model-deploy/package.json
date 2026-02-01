@@ -1,0 +1,16 @@
+{
+  "name": "ai-model-deploy",
+  "version": "1.0.0",
+  "description": "Deploy ML models to cloud platforms. Replicate, HuggingFace Inference, Modal scaffolding.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "ai-model-deploy": "dist/cli.js" },
+  "scripts": { "build": "tsc", "prepublishOnly": "npm run build" },
+  "keywords": ["ai", "llm", "deploy", "replicate", "huggingface", "modal", "inference", "cli", "npx", "developer-tools", "typescript"],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/lxgicstudios/ai-model-deploy" },
+  "dependencies": { "commander": "^12.1.0", "chalk": "^4.1.2" },
+  "devDependencies": { "typescript": "^5.6.0", "@types/node": "^22.0.0" },
+  "engines": { "node": ">=18" }
+}

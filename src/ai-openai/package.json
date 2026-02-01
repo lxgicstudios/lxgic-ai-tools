@@ -1,0 +1,67 @@
+{
+  "name": "ai-openai",
+  "version": "1.0.0",
+  "description": "OpenAI integration setup with streaming, function calling, vision, and cost tracking. TypeScript-ready GPT-4 client.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-openai": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "openai",
+    "gpt",
+    "gpt-4",
+    "gpt-4-turbo",
+    "chatgpt",
+    "api",
+    "streaming",
+    "function-calling",
+    "tools",
+    "vision",
+    "embeddings",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "code-generation",
+    "text-generation"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-openai"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-openai#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-openai/issues"
+  },
+  "dependencies": {
+    "openai": "^4.73.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2",
+    "p-limit": "^3.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

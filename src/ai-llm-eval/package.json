@@ -1,0 +1,16 @@
+{
+  "name": "ai-llm-eval",
+  "version": "1.0.0",
+  "description": "LLM output testing and evaluation. Assertions, metrics, regression testing for AI responses.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "ai-llm-eval": "dist/cli.js" },
+  "scripts": { "build": "tsc", "prepublishOnly": "npm run build" },
+  "keywords": ["ai", "llm", "eval", "testing", "assertions", "metrics", "regression", "quality", "cli", "npx", "developer-tools", "typescript"],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/lxgicstudios/ai-llm-eval" },
+  "dependencies": { "commander": "^12.1.0", "chalk": "^4.1.2" },
+  "devDependencies": { "typescript": "^5.6.0", "@types/node": "^22.0.0" },
+  "engines": { "node": ">=18" }
+}

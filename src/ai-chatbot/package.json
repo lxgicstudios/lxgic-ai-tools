@@ -1,0 +1,16 @@
+{
+  "name": "ai-chatbot",
+  "version": "1.0.0",
+  "description": "Drop-in chat UI and backend for AI applications. React components, API routes, streaming support.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "ai-chatbot": "dist/cli.js" },
+  "scripts": { "build": "tsc", "prepublishOnly": "npm run build" },
+  "keywords": ["ai", "llm", "chatbot", "chat-ui", "react", "nextjs", "streaming", "openai", "claude", "cli", "npx", "developer-tools", "typescript"],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/lxgicstudios/ai-chatbot" },
+  "dependencies": { "commander": "^12.1.0", "chalk": "^4.1.2" },
+  "devDependencies": { "typescript": "^5.6.0", "@types/node": "^22.0.0" },
+  "engines": { "node": ">=18" }
+}
